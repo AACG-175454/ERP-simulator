@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "standard_reference": "ISA-95 / IEC 62264",
+  "simulated_data": true,
+  "source_scope": "Lead Time de fabricación PC001",
+  "events": [
+    {
+      "event_id": "LT-175454-001",
+      "timestamp": "2026-12-02T20:00:00Z",
+      "isa95_level": 4,
+      "event_type": "ProductionPlanRequested",
+      "source": "ERP.Sales",
+      "target": "ERP.Planning",
+      "payload": {"product_code": "PC001", "quantity": 30, "simulated": true}
+    },
+    {
+      "event_id": "LT-175454-002",
+      "timestamp": "2026-12-02T20:00:01Z",
+      "isa95_level": 4,
+      "event_type": "MaterialAvailabilityEvaluated",
+      "source": "ERP.MRP",
+      "target": "ERP.LeadTime",
+      "payload": {"material_code": "GPU001", "required": 30, "available": 20, "shortage": 10, "simulated": false}
+    },
+    {
+      "event_id": "LT-175454-003",
+      "timestamp": "2026-12-02T20:00:02Z",
+      "isa95_level": 3,
+      "event_type": "OperationScheduled",
+      "source": "MOM.ProductionPlanning",
+      "target": "ERP.LeadTime",
+      "payload": {"operation": "PREP-BOARD", "depends_on": [], "materials": ["CPU001", "MB001", "RAM001"], "simulated": true}
+    },
+    {
+      "event_id": "LT-175454-004",
+      "timestamp": "2026-12-02T20:00:03Z",
+      "isa95_level": 4,
+      "event_type": "LeadTimeCalculated",
+      "source": "ERP.LeadTime",
+      "target": "ERP.Planning",
+      "payload": {"status": "SIMULATION_RESULT", "requires_human_approval": true, "simulated": true}
+    }
+  ]
+}
