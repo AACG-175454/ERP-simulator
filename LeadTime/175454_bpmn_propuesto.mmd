@@ -1,0 +1,18 @@
+flowchart LR
+    A((Inicio)) --> B[Recibir orden y cantidad]
+    B --> C[Consultar BOM, inventario y recepciones]
+    C --> D{¿BOM y datos vigentes?}
+    D -- No --> E[Marcar no calculable y explicar faltantes]
+    D -- Sí --> F[Validar dependencias sin ciclos]
+    F --> G{¿Dependencias válidas?}
+    G -- No --> E
+    G -- Sí --> H[Programar operaciones elegibles]
+    H --> I{¿Materiales y recurso disponibles?}
+    I -- No --> J[Esperar material o recurso y registrar causa]
+    J --> H
+    I -- Sí --> K[Ejecutar operación]
+    K --> L{¿Hay operaciones pendientes?}
+    L -- Sí --> H
+    L -- No --> M[Calcular Lead Time, espera y ruta crítica]
+    M --> N[Mostrar plan y advertencias]
+    N --> O((Fin))
