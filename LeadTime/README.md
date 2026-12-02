@@ -9,8 +9,8 @@ Este paquete completa el diseño funcional solicitado para la Issue #283: optimi
 - `175454_schema_extension.sql`: diseño lógico de persistencia propuesto.
 - `lead_time_planner.py`: motor determinista local.
 - `test_lead_time_planner.py`: pruebas automatizadas.
-- `175454_bpmn_propuesto.mmd`: modelo de proceso.
-- `175454_isa95_events.json`: eventos ISA-95 con marca de datos simulados.
+- `Diagrama_LeadTime_175454 (1).mmd`: modelo de proceso original ya existente.
+- `AACG_LeadTime_TechAssembly_ISA95_175454.json`: eventos ISA-95 originales ya existentes.
 
 ## Verificación
 
@@ -18,5 +18,5 @@ El JSON se valida con `ConvertFrom-Json`. Las pruebas Python requieren una insta
 
 ## Control de publicación
 
-Los archivos son locales. No se sincronizó ninguna rama, no se modificó GitHub y no se creó ni publicó un PR.
+Se conservaron los archivos ISA-95 y BPMN originales; no se agregan copias equivalentes.
 
