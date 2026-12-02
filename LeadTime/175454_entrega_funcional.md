@@ -96,6 +96,6 @@ La implementación local en `lead_time_planner.py` y `test_lead_time_planner.py`
 
 - `lead_time_planner.py`: motor determinista, sin conexión externa.
 - `test_lead_time_planner.py`: pruebas ejecutables con `unittest`.
-- `175454_bpmn_propuesto.mmd`: BPMN conceptual en Mermaid.
-- `175454_isa95_events.json`: eventos ISA-95 con datos simulados.
+- `Diagrama_LeadTime_175454 (1).mmd`: diagrama BPMN/flujo original de la matrícula 175454, conservado.
+- `AACG_LeadTime_TechAssembly_ISA95_175454.json`: catálogo ISA-95 original de 20 eventos, conservado.
 
